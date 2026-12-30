@@ -1,6 +1,6 @@
 # Battle for Middle-Earth 1 Trainer (Version 1.03)
 
-![BFME1 Trainer Version 1.03 Banner](assets/Header_1300x372.png?v=1.03)
+![BFME1 Trainer Version 1.03 Banner](assets/Header_v1.03_1300x372.png)
 
 A standalone, **local-player-only** memory trainer built for **The Lord of the Rings: The Battle for Middle-earth I (Version 1.03)** (`lotrbfme.exe` / `game.dat`).
 
@@ -30,9 +30,9 @@ All cheats filter against `ThePlayerList->m_local`, so AI opponents never benefi
 
 ## Screenshots
 
-![Trainer Showcase](assets/Gallery_1_Showcase_1920x1080.png?v=1.03)
+![Trainer Showcase](assets/Gallery_1_v1.03_1920x1080.png)
 
-![Hotkeys & Features Reference](assets/Gallery_2_Hotkeys_1920x1080.png?v=1.03)
+![Hotkeys & Features Reference](assets/Gallery_2_v1.03_1920x1080.png)
 
 ---
 
